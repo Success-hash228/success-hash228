@@ -1,89 +1,48 @@
-# Success Oloyede 🇳🇬 💻
+# Success Oloyede 🇳🇬 ⚙️
 
 ```text
-[Engine Status]  -> INITIATING_MACBOOK_TRACK_EVALUATION
-[Target Track]   -> Cardtonic Upskill 4.0 // Software Engineering Workstation Vetting
-[Vetting Node]   -> @success-hash228
+[Engine Status]  -> CRITICAL_OPERATIONAL_LIFELINE_PHASE
+[Target Track]   -> Cardtonic Upskill 4.0 // Tech Scholarship Track (AltSchool Africa)
+[Profile Node]   -> @success-hash228
 ```
 
-![GitHub Grid Streak](https://herokuapp.com)
-
 ---
 
-## 📊 Live Telemetry & Core Engineering Metrics
+## 📊 Fragmented Self-Taught Sandbox & Script Experiments
 
-### ⚙️ System Profile
-[![GitHub Stats](https://vercel.app)](https://github.com)
-[![Top Langs](https://vercel.app)](https://github.com)
+This repository layer documents my jagged transition from static technical content layouts into logical scripting systems. These are not enterprise deployments; they represent my unguided, resource-constrained attempts to map out structural logic blocks completely alone.
 
-### 📈 Operational Health Checks
-* **Production Deployment Workflow:** ![Workflow Status](https://shields.io)
-* **API Route Response Rate:** ![Uptime](https://shields.io)
-* **Code Maintenance Rating:** ![Maintainability](https://shields.io)
-* **Vulnerability Audit Status:** ![Security](https://shields.io)
+### 🧪 Prototyping & Layout Frameworks
 
----
-
-## 📈 Production Registry: Fintech & System Implementations
-
-| Engineering Asset | Architecture & Code Stacks | Core Logic Mechanism | Live Validation & Milestones |
+| Project Node | Tooling & Languages | Structural Boundaries & Friction | Verification Interface |
 | :--- | :--- | :--- | :--- |
-| 🌍 **DigiVerde** | `Python` / `Lovable API` / `PostgreSQL` | Climate fintech node processing localized SME data profiles via lightweight WhatsApp webhooks. | 🏆 **ACCESS Nigeria Hackathon 2026 Live Pitch Finalist** <br> [Launch App](https://lovable.app) \| [Schema Code](https://github.com) |
-| ⚡ **OXINE-SOVEREIGN** | `TypeScript` / `Node.js` / `ESLint` | Time-boxed state machine executed under strict hardware limits for the Abeokuta Hackathon. | 🏅 **Camp Fire Hackathon Abeokuta Workshop Node** <br> [Inspect Code](https://github.com) |
-| 🎮 **Bitrot** | `State Logic` / `Vanilla JavaScript` | Asynchronous interactive condition loop engine deployed and verified on indie hosting nodes. | [Deploy Build](https://itch.io) |
-| ✍️ **Content Networks** | `Semantic HTML5` / `CSS3 Modules` | Zero-bloat, lightweight frontend frameworks structurally optimized to bypass regional network timeouts. | [View Node](https://github.io) |
+| **DigiVerde Prototype** | Python / Lovable AI | An unoptimized, low-code prototype testing simple WhatsApp webhook integration flows. Completely lacks true architectural scaling. | 🏆 **ACCESS Nigeria Hackathon 2026 Live Pitch Finalist** <br> [Launch Web Node](https://lovable.app) |
+| **OXINE-SOVEREIGN** | TypeScript / Node.js | Entry-tier hackathon project mapping basic functional loops on restricted 2GB hardware footprints between power failure walls. | [Inspect Code](https://github.com) |
+| **Bitrot Logic** | Vanilla JavaScript | A crude, unoptimized conditional state machine tracing primitive multi-option browser choice cycles. | [Play Build](https://itch.io) |
+| **Content Frameworks** | Semantic HTML5 / CSS3 | Legacy static structure matrices built during my survival grind as a niche technical content writer. | [View Node](https://github.io) |
 
 ---
 
-## 🛠️ Infrastructure & Environment Diagnostics
+## ⚠️ System Vulnerabilities & Intellectual Caps (Why I Need AltSchool)
 
 ```json
 {
-  "fintech_performance_benchmarks": {
-    "first_meaningful_paint": "0.3s under restricted mobile network layers",
-    "transaction_payload_density": "Stripped JSON payloads to minimize client data drain",
-    "connection_timeout_handling": "Implemented aggressive retries for unstable local towers"
-  },
-  "hardware_resource_footprint": {
-    "host_device_optimization": "Configured to compile flawlessly on entry-tier mobile setups",
-    "runtime_memory_management": "Isolated memory execution structures to prevent background leaks",
-    "offline_resilience_mode": "Scripts structured for offline unit compilation during data gaps"
-  },
-  "deterministic_bug_resolutions": {
-    "resolved_critical_glitches": [
-      "Fixed asynchronous race condition within the DigiVerde webhook registration cycles",
-      "Resolved cross-origin blockages during time-boxed deployment phases at the Camp Fire Workshop"
-    ]
-  }
+  "structural_gaps": "Total absence of formal instruction in production database normalization, system complexity guarding, or OOP patterns",
+  "architectural_status": "Codebases are highly unoptimized scripts with massive gaps in clean formatting, data encapsulation, and API route design",
+  "operational_ceiling": "Fragmented, incomplete knowledge bases resulting from years of unguided study without a structured curriculum matrix"
 }
 ```
 
 ---
 
-## ⚙️ Version Control & Strategic Evolution Logs
-
-### 🕒 Semantic Versioning Timeline
-* `v1.2.0` (Production): Deployed PostgreSQL transactional database syncing loops for DigiVerde endpoints.
-* `v1.1.0` (Staging): Implemented state handling logic mechanics for the Bitrot conditional loop system.
-* `v1.0.0` (Legacy): Released semantic structure matrices for lightweight mobile web performance testing.
-
-### 🤝 Regional Tech Integration Metrics
-```text
-\$ data-stream --fetch metrics
-> [LOG] Tracked User Conversion Events: 400+ Sandbox Interactions Logged
-> [LOG] Verified Peer Iteration Output: 14 Structural Code Adaptations Executed
-> [LOG] Autonomous Coding Input: Countless sessions logged across Cisco Academy & freeCodeCamp nodes
-```
-
----
-## ⚡ Core Operational Verification
+## ⚡ The Baseline Lifeline Registry
 
 ```bash
-\$ verification-engine --check @success-hash228
-> [COMPILING] 15 Public Repositories Active.
-> [SUCCESS] Zero copied boot camp templates identified.
-> [SUCCESS] Real structural resilience verified across local infrastructure friction.
+\$ diagnostics --verify current-friction
+> [ALERT] Infrastructure state: Recurrent connection drops due to total data bankruptcy.
+> [ALERT] Hardware state: Systems compiling on restricted, low-tier device screens.
+> [STATUS] Core requirement: Absolute necessity for structured academic architecture and baseline power leverage.
 ```
 
 ---
-*This control panel presents the unvarnished reality of an independent, self-taught software engine. I build high-utility systems tailored to survive local bottlenecks, operating continuously with or without corporate backing.*
+*This sandbox documents an unstoppable builder running out of fuel. Every file represents raw human effort to break out of economic and educational stagnation, running on sheer survival drive until formal training is secured.*
